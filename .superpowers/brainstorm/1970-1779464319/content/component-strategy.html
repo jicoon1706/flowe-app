@@ -1,0 +1,28 @@
+<h2>How should we handle UI components in React Native?</h2>
+<p class="subtitle">The prototype uses shadcn/ui (web). RN needs a different approach.</p>
+
+<div class="options">
+  <div class="option" data-choice="nativewind" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Build custom components with NativeWind</h3>
+      <p>Create a small, focused set of reusable components (Button, Card, Input, Modal) styled with NativeWind. Mimics the shadcn/ui philosophy — your own primitives, fully controlled.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="paper" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>React Native Paper (Material Design)</h3>
+      <p>Use a battle-tested component library. Trade-off: Material Design look differs from your custom dark/lime aesthetic — requires significant theming overrides.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="hybrid" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Hybrid: NativeWind + React Native primitives</h3>
+      <p>Use React Native's built-in components (Pressable, TextInput, Modal, etc.) styled with NativeWind. No extra library. Clean, minimal, full control over look.</p>
+    </div>
+  </div>
+</div>

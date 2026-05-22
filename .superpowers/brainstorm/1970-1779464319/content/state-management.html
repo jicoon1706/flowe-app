@@ -1,0 +1,28 @@
+<h2>How should we manage app state?</h2>
+<p class="subtitle">State management affects data flow and component communication</p>
+
+<div class="options">
+  <div class="option" data-choice="zustand" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Zustand (already in package.json)</h3>
+      <p>Lightweight, minimal boilerplate. Flat stores with actions. Easy to split by domain (auth, accounts, transactions). Package.json already includes it.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="context" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>React Context + useReducer</h3>
+      <p>Built-in, no extra dependencies. Good for simpler apps but can get verbose with multiple stores and cross-cutting concerns.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="redux" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Redux Toolkit</h3>
+      <p>Industry standard, powerful devtools, extensive ecosystem. Trade-off: more boilerplate and complexity for an app this size.</p>
+    </div>
+  </div>
+</div>

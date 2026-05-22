@@ -1,0 +1,28 @@
+<h2>How should we handle animations and transitions?</h2>
+<p class="subtitle">The user journey mentions several animated elements (checkmarks, progress, etc.)</p>
+
+<div class="options">
+  <div class="option" data-choice="react-native-reanimated" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>React Native Reanimated</h3>
+      <p>The standard for smooth animations in RN. Handles the success animations, progress circles, PIN shake, and haptic feedback. Requires extra native setup but well-supported.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="basic" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Basic RN Animated API</h3>
+      <p>Built-in Animated API, no extra dependencies. Can handle simple fades and scales. May be limiting for complex sequences (like the PIN shake + error message timing).</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="minimal" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Minimal — defer animations</h3>
+      <p>Build the app with static UI first. Add animations as polish at the end. Faster to get the functional app running, then refine the feel.</p>
+    </div>
+  </div>
+</div>

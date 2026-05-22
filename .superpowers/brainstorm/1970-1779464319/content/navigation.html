@@ -1,0 +1,28 @@
+<h2>How should we handle navigation structure?</h2>
+<p class="subtitle">Navigation shapes the app's architecture and user flows</p>
+
+<div class="options">
+  <div class="option" data-choice="stack" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>React Navigation Stack</h3>
+      <p>Modal-style navigation with stack layers. The prototype uses this pattern — screens push onto a stack, modals overlay. Familiar pattern, good for the Add Transaction modal flow.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="tabs" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Bottom Tab Navigator (already in package.json)</h3>
+      <p>5 tabs: Home | Calendar | + (center) | Cash Flow | Settings. The center + is a prominent lime FAB that opens Add Transaction modal from anywhere. Simple, stable.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="expo-router" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Expo Router (file-based)</h3>
+      <p>Routes as files in app/ directory. The user journey doc specifically references app/_layout.tsx. Modern approach, but less flexible for complex nested flows.</p>
+    </div>
+  </div>
+</div>

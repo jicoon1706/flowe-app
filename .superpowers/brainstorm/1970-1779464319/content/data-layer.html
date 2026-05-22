@@ -1,0 +1,28 @@
+<h2>How should we handle data and persistence for now?</h2>
+<p class="subtitle">Backend (Supabase) comes later — frontend needs data to work with</p>
+
+<div class="options">
+  <div class="option" data-choice="mock" onclick="toggleSelect(this)">
+    <div class="letter">A</div>
+    <div class="content">
+      <h3>Mock data with Zustand + AsyncStorage</h3>
+      <p>Build with realistic mock data stored in Zustand + AsyncStorage. Simulates the real app flow. When Supabase is ready, replace the store layer with API calls. Most practical for frontend-first development.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="services" onclick="toggleSelect(this)">
+    <div class="letter">B</div>
+    <div class="content">
+      <h3>Service layer with mock implementations</h3>
+      <p>Define the full API interface now (repositories/services) with mock implementations. When Supabase is added, only the service implementations change. More upfront work but cleaner migration later.</p>
+    </div>
+  </div>
+
+  <div class="option" data-choice="supabase-first" onclick="toggleSelect(this)">
+    <div class="letter">C</div>
+    <div class="content">
+      <h3>Build with Supabase from the start</h3>
+      <p>Set up Supabase client now, build the full schema and persistence as we go. No mock data — everything hits the backend. More work upfront but no technical debt from "mock then replace" patterns.</p>
+    </div>
+  </div>
+</div>
