@@ -8,6 +8,7 @@ import { colors } from '../theme';
 import type { AppStage } from '../types';
 import AuthLayout from './auth/_layout';
 import OnboardingLayout from './onboarding/_layout';
+import MainLayout from './(main)/_layout';
 
 // Placeholder screens - will be built in later phases
 function HomeScreen() {
@@ -78,12 +79,6 @@ export default function AppLayout() {
             border: colors.border,
             notification: colors.primary,
           },
-          fonts: {
-            regular: { fontFamily: 'System', fontWeight: '400' },
-            medium: { fontFamily: 'System', fontWeight: '500' },
-            bold: { fontFamily: 'System', fontWeight: '700' },
-            heavy: { fontFamily: 'System', fontWeight: '800' },
-          },
         }}
       >
         <Stack.Navigator screenOptions={{ headerShown: false }}>
@@ -94,7 +89,7 @@ export default function AppLayout() {
             <Stack.Screen name="Onboarding" component={OnboardingStack} />
           )}
           {stage === 'app' && (
-            <Stack.Screen name="Main" component={MainTabs} />
+            <Stack.Screen name="Main" component={MainLayout} />
           )}
         </Stack.Navigator>
       </NavigationContainer>
